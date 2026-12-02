@@ -36,27 +36,27 @@ function resolveQuestion(title) {
   return questions.find(question => normalize(question.title).startsWith(prefix));
 }
 
+// Pemetaan demografi memakai entry ID, bukan formIndex, karena nomor urut
+// pertanyaan bisa berubah saat form diedit (entry ID tetap).
+const DEMOGRAPHIC_ENTRIES = {
+  1049446518: () => 'Ya',
+  1909891306: respondent => respondent.demographics.nama,
+  1824916719: respondent => String(respondent.demographics.usia),
+  1520202643: respondent => respondent.demographics.statusPekerjaan,
+  811118187: respondent => respondent.demographics.domisili,
+  694573721: respondent => respondent.demographics.lamaBekerja
+};
+
 function answerFor(question, respondent) {
   if (question.dimension) return respondent.answers[question.entry];
 
-  const { demographics } = respondent;
+  const resolver = DEMOGRAPHIC_ENTRIES[Number(question.entry)];
 
-  switch (question.formIndex) {
-    case 0:
-      return 'Ya';
-    case 2:
-      return demographics.nama;
-    case 3:
-      return String(demographics.usia);
-    case 4:
-      return demographics.statusPekerjaan;
-    case 5:
-      return demographics.domisili;
-    case 6:
-      return demographics.lamaBekerja;
-    default:
-      throw new Error(`Tidak ada jawaban untuk: ${question.title}`);
+  if (!resolver) {
+    throw new Error(`Tidak ada jawaban untuk: ${question.title}`);
   }
+
+  return resolver(respondent);
 }
 
 // Tolak lebih awal kalau data responden belum lengkap. Ini mencegah respons
