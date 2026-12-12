@@ -96,5 +96,12 @@
     "status": "submitted",
     "targetAt": "2026-12-12T16:24:00+07:00",
     "submittedAt": "2026-12-12T09:26:54.628Z"
+  },
+  "R15": {
+    "respondentId": "R15",
+    "name": "Teguh Santoso",
+    "status": "submitted",
+    "targetAt": "2026-12-12T16:41:00+07:00",
+    "submittedAt": "2026-12-12T09:43:41.699Z"
   }
 }
