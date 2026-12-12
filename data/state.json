@@ -159,5 +159,12 @@
     "status": "submitted",
     "targetAt": "2026-12-12T19:03:00+07:00",
     "submittedAt": "2026-12-12T12:08:01.584Z"
+  },
+  "R24": {
+    "respondentId": "R24",
+    "name": "Dedi Kurniawan",
+    "status": "submitted",
+    "targetAt": "2026-12-12T19:21:00+07:00",
+    "submittedAt": "2026-12-12T12:24:48.757Z"
   }
 }
