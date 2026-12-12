@@ -152,5 +152,12 @@
     "status": "submitted",
     "targetAt": "2026-12-12T18:45:00+07:00",
     "submittedAt": "2026-12-12T11:46:14.046Z"
+  },
+  "R23": {
+    "respondentId": "R23",
+    "name": "Catur Wibowo",
+    "status": "submitted",
+    "targetAt": "2026-12-12T19:03:00+07:00",
+    "submittedAt": "2026-12-12T12:08:01.584Z"
   }
 }
