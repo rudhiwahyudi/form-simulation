@@ -1,14 +1,14 @@
 const { submit } = require('./cloud-submit');
 const { buildRespondents } = require('./lib/simulation');
 
-// Kirim 10 responden langsung (tanpa scheduler), satu per satu.
+// Kirim semua responden langsung (tanpa scheduler), satu per satu.
 // Jeda kecil hanya supaya tidak dianggap traffic abnormal oleh Google.
 const DELAY_MS = 8000;
 
 const sleep = ms => new Promise(resolve => setTimeout(resolve, ms));
 
 async function main() {
-  const respondents = buildRespondents(10);
+  const respondents = buildRespondents();
   const results = [];
 
   for (const [index, respondent] of respondents.entries()) {

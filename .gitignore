@@ -2,3 +2,5 @@ node_modules/
 .browser-profile/
 output/
 hs_err_pid*.log
+
+.pw-browsers/

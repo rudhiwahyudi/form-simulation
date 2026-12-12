@@ -7,7 +7,7 @@ const { buildRespondents } = require('./lib/simulation');
 function main() {
   const schedule = loadSchedule();
   const state = loadState();
-  const respondents = buildRespondents(10);
+  const respondents = buildRespondents();
 
   if (!schedule) {
     console.error('Belum ada data/schedule.json. Jalankan: npm run schedule');

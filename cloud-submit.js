@@ -3,7 +3,7 @@ const questions = require('./lib/questions.json');
 const { buildRespondents } = require('./lib/simulation');
 
 const FORM_URL =
-  'https://docs.google.com/forms/d/e/1FAIpQLSdjYJy4xzVl28dGCUzNAY2zIm9W4uoxO0bjs12GMjT2AyAZRA/viewform';
+  'https://docs.google.com/forms/d/e/1FAIpQLSe_Sq6ZbSS5RYZK75KcMeDYRFWNjycDdCW3GSHhm7wFO4lUCA/viewform';
 
 // Form ini terdiri dari 5 halaman. Mengirim semua entry sekaligus lewat
 // /formResponse hanya menyimpan jawaban halaman pertama (persetujuan), jadi
@@ -39,12 +39,12 @@ function resolveQuestion(title) {
 // Pemetaan demografi memakai entry ID, bukan formIndex, karena nomor urut
 // pertanyaan bisa berubah saat form diedit (entry ID tetap).
 const DEMOGRAPHIC_ENTRIES = {
-  1049446518: () => 'Ya',
-  1909891306: respondent => respondent.demographics.nama,
-  1824916719: respondent => String(respondent.demographics.usia),
-  1520202643: respondent => respondent.demographics.statusPekerjaan,
-  811118187: respondent => respondent.demographics.domisili,
-  694573721: respondent => respondent.demographics.lamaBekerja
+  1370972912: () => 'Ya',
+  373921313: respondent => respondent.demographics.nama,
+  1293463576: respondent => String(respondent.demographics.usia),
+  1844744692: respondent => respondent.demographics.statusPekerjaan,
+  1531974452: respondent => respondent.demographics.domisili,
+  1816178733: respondent => respondent.demographics.lamaBekerja
 };
 
 function answerFor(question, respondent) {
@@ -174,7 +174,7 @@ async function fillPage(page, respondent) {
 }
 
 async function submit(respondentId, { dryRun = false } = {}) {
-  const respondent = buildRespondents(10).find(item => item.id === respondentId);
+  const respondent = buildRespondents().find(item => item.id === respondentId);
 
   if (!respondent) throw new Error(`Respondent tidak valid: ${respondentId}`);
 

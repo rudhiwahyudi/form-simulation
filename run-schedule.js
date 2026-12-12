@@ -93,7 +93,7 @@ async function run({ dryRun = false, force = null, now = Date.now() } = {}) {
     return report;
   }
 
-  const name = buildRespondents(10).find(item => item.id === entry.respondentId)
+  const name = buildRespondents().find(item => item.id === entry.respondentId)
     ?.demographics.nama;
   const names = force ? null : await knownNames();
 

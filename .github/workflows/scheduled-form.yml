@@ -1,15 +1,15 @@
-name: Scheduled 10 dummy form responses
+name: Scheduled dummy form responses
 
 on:
   # Cron hanya dipakai untuk menyambung job yang berjalan lama. Interval 5
-  # menit tidak bisa diandalkan: GitHub hanya memicu 2 dari ~300 jadwal pada
-  # repo ini, sehingga job dibuat hidup ~5,5 jam dan loop sendiri.
+  # menit tidak bisa diandalkan: GitHub hanya memicu sebagian kecil jadwal
+  # pada repo ini, sehingga job dibuat hidup lama dan loop sendiri.
   schedule:
     - cron: "*/30 * * * *"
   workflow_dispatch:
     inputs:
       respondent:
-        description: "Paksa kirim satu responden (R01-R10), kosongkan untuk mode jadwal"
+        description: "Paksa kirim satu responden (R01-R37), kosongkan untuk mode jadwal"
         required: false
         default: ""
       dry_run:
@@ -53,7 +53,22 @@ jobs:
         env:
           RESPONDENT: ${{ inputs.respondent }}
           DRY_RUN: ${{ inputs.dry_run }}
-          MAX_RUNTIME_MS: "19800000"
+          MAX_RUNTIME_MS: "28800000"
           SHEET_CSV_URL: ${{ secrets.SHEET_CSV_URL }}
         shell: bash
         run: node watch-schedule.js
+
+      # State harus tersimpan walau job dihentikan, supaya responden yang sudah
+      # terkirim tidak dikirim ulang pada run berikutnya.
+      - name: Simpan state
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data
+          if git diff --staged --quiet; then
+            echo "Tidak ada perubahan state."
+          else
+            git commit -m "chore: update jadwal & state pengisian"
+            git push
+          fi

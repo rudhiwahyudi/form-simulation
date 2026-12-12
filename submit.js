@@ -13,7 +13,7 @@ const CONFIG = {
   formUrl:
     'https://docs.google.com/forms/d/e/1FAIpQLSdjYJy4xzVl28dGCUzNAY2zIm9W4uoxO0bjs12GMjT2AyAZRA/viewform',
 
-  totalRespondents: 10,
+  totalRespondents: 12,
 
   // Jeda antar submit (ms). Google Forms mencatat waktu submit di server,
   // jadi jeda ini yang membuat jam tiap respons berbeda.
