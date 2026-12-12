@@ -215,5 +215,12 @@
     "status": "submitted",
     "targetAt": "2026-12-12T21:27:00+07:00",
     "submittedAt": "2026-12-12T14:27:18.409Z"
+  },
+  "R32": {
+    "respondentId": "R32",
+    "name": "Lukman Hakim",
+    "status": "submitted",
+    "targetAt": "2026-12-12T21:45:00+07:00",
+    "submittedAt": "2026-12-12T14:49:05.589Z"
   }
 }
