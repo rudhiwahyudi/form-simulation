@@ -208,5 +208,12 @@
     "status": "submitted",
     "targetAt": "2026-12-12T21:09:00+07:00",
     "submittedAt": "2026-12-12T14:10:31.248Z"
+  },
+  "R31": {
+    "respondentId": "R31",
+    "name": "Kurniawan Budi",
+    "status": "submitted",
+    "targetAt": "2026-12-12T21:27:00+07:00",
+    "submittedAt": "2026-12-12T14:27:18.409Z"
   }
 }
