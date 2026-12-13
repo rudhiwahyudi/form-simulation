@@ -1,133 +1,58 @@
 {
-  "generatedAt": "2026-12-12T08:25:00.000Z",
+  "generatedAt": "2026-12-13T11:06:11.293Z",
   "timezone": "WIB (UTC+7)",
-  "windowStart": "2026-12-12T16:00:00+07:00",
-  "windowEnd": "2026-12-12T24:00:00+07:00",
+  "windowStart": "2026-12-13T18:00:00+07:00",
+  "windowEnd": "2026-12-13T23:30:00+07:00",
   "entries": [
     {
-      "respondentId": "R13",
-      "targetAt": "2026-12-12T16:10:00+07:00",
+      "respondentId": "R38",
+      "targetAt": "2026-12-13T18:31:00+07:00",
       "gapMs": 0
     },
     {
-      "respondentId": "R14",
-      "targetAt": "2026-12-12T16:26:00+07:00",
-      "gapMs": 1020000
+      "respondentId": "R39",
+      "targetAt": "2026-12-13T18:45:00+07:00",
+      "gapMs": 840000
     },
     {
-      "respondentId": "R15",
-      "targetAt": "2026-12-12T16:43:00+07:00",
-      "gapMs": 1020000
+      "respondentId": "R40",
+      "targetAt": "2026-12-13T19:09:00+07:00",
+      "gapMs": 1440000
     },
     {
-      "respondentId": "R16",
-      "targetAt": "2026-12-12T17:00:00+07:00",
-      "gapMs": 1020000
+      "respondentId": "R41",
+      "targetAt": "2026-12-13T19:46:00+07:00",
+      "gapMs": 2220000
     },
     {
-      "respondentId": "R17",
-      "targetAt": "2026-12-12T17:17:00+07:00",
-      "gapMs": 1080000
+      "respondentId": "R42",
+      "targetAt": "2026-12-13T20:33:00+07:00",
+      "gapMs": 2820000
     },
     {
-      "respondentId": "R18",
-      "targetAt": "2026-12-12T17:34:00+07:00",
-      "gapMs": 1020000
+      "respondentId": "R43",
+      "targetAt": "2026-12-13T20:46:00+07:00",
+      "gapMs": 780000
     },
     {
-      "respondentId": "R19",
-      "targetAt": "2026-12-12T17:55:00+07:00",
-      "gapMs": 1080000
+      "respondentId": "R44",
+      "targetAt": "2026-12-13T21:39:00+07:00",
+      "gapMs": 3180000
     },
     {
-      "respondentId": "R20",
-      "targetAt": "2026-12-12T18:12:00+07:00",
-      "gapMs": 1080000
+      "respondentId": "R45",
+      "targetAt": "2026-12-13T21:55:00+07:00",
+      "gapMs": 960000
     },
     {
-      "respondentId": "R21",
-      "targetAt": "2026-12-12T18:29:00+07:00",
-      "gapMs": 1080000
+      "respondentId": "R46",
+      "targetAt": "2026-12-13T22:39:00+07:00",
+      "gapMs": 2640000
     },
     {
-      "respondentId": "R22",
-      "targetAt": "2026-12-12T18:46:00+07:00",
-      "gapMs": 1080000
-    },
-    {
-      "respondentId": "R23",
-      "targetAt": "2026-12-12T19:08:00+07:00",
-      "gapMs": 1080000
-    },
-    {
-      "respondentId": "R24",
-      "targetAt": "2026-12-12T19:24:00+07:00",
-      "gapMs": 1080000
-    },
-    {
-      "respondentId": "R25",
-      "targetAt": "2026-12-12T19:41:00+07:00",
-      "gapMs": 1080000
-    },
-    {
-      "respondentId": "R26",
-      "targetAt": "2026-12-12T19:58:00+07:00",
-      "gapMs": 1080000
-    },
-    {
-      "respondentId": "R27",
-      "targetAt": "2026-12-12T20:20:00+07:00",
-      "gapMs": 1080000
-    },
-    {
-      "respondentId": "R28",
-      "targetAt": "2026-12-12T20:36:00+07:00",
-      "gapMs": 1080000
-    },
-    {
-      "respondentId": "R29",
-      "targetAt": "2026-12-12T20:53:00+07:00",
-      "gapMs": 1080000
-    },
-    {
-      "respondentId": "R30",
-      "targetAt": "2026-12-12T21:10:00+07:00",
-      "gapMs": 1080000
-    },
-    {
-      "respondentId": "R31",
-      "targetAt": "2026-12-12T21:27:00+07:00",
-      "gapMs": 1080000
-    },
-    {
-      "respondentId": "R32",
-      "targetAt": "2026-12-12T21:49:00+07:00",
-      "gapMs": 1080000
-    },
-    {
-      "respondentId": "R33",
-      "targetAt": "2026-12-13T08:23:00+07:00",
-      "gapMs": 1080000
-    },
-    {
-      "respondentId": "R34",
-      "targetAt": "2026-12-13T08:25:00+07:00",
-      "gapMs": 1080000
-    },
-    {
-      "respondentId": "R35",
-      "targetAt": "2026-12-13T08:27:00+07:00",
-      "gapMs": 1080000
-    },
-    {
-      "respondentId": "R36",
-      "targetAt": "2026-12-13T08:28:00+07:00",
-      "gapMs": 1080000
-    },
-    {
-      "respondentId": "R37",
-      "targetAt": "2026-12-13T08:30:00+07:00",
-      "gapMs": 1080000
+      "respondentId": "R47",
+      "targetAt": "2026-12-13T23:10:00+07:00",
+      "gapMs": 1860000
     }
   ]
 }
