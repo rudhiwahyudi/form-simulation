@@ -362,5 +362,12 @@
     "status": "submitted",
     "targetAt": "2026-12-14T12:31:00+07:00",
     "submittedAt": "2026-12-14T05:35:23.545Z"
+  },
+  "R53": {
+    "respondentId": "R53",
+    "name": "Ivan Setiawan",
+    "status": "submitted",
+    "targetAt": "2026-12-14T13:17:00+07:00",
+    "submittedAt": "2026-12-14T06:22:13.545Z"
   }
 }
