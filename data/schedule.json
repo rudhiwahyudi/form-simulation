@@ -38,6 +38,11 @@
       "respondentId": "R81",
       "targetAt": "2026-12-16T16:33:00+07:00",
       "gapMs": 4440000
+    },
+    {
+      "respondentId": "R82",
+      "targetAt": "2026-12-16T23:30:00+07:00",
+      "gapMs": 0
     }
   ]
 }
